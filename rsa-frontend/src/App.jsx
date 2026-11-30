@@ -66,7 +66,7 @@ function Crypt({ title, label, keyName, exp, n }) {
   return (
     <section>
       <h2>{title} <small>using {keyName}</small></h2>
-      <input type="number" value={text} onChange={(e) => setText(e.target.value)} />
+      <input type="number" placeholder={`${label} (0 to ${n - 1n})`} value={text} onChange={(e) => setText(e.target.value)} />
       {out && <p className={out.startsWith('Error') ? 'err' : ''}>{out}</p>}
     </section>
   );
